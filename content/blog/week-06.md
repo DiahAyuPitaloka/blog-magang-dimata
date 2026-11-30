@@ -1,0 +1,13 @@
+---
+title: "Week 06 - Evaluasi Model Forecasting, Revisi Data, dan Pengembangan Dashboard Interaktif"
+week: "Week 06"
+date: "28 September - 3 Oktober 2026"
+tags: ["Magang", "UI/UX", "Frontend"]
+coverImage: "/images/week-06.png"
+---
+
+Laporan ini merangkum kegiatan magang di PT. Dimata Sora Jayate pada minggu keenam, yang berlangsung dari tanggal 28 September hingga 3 Oktober 2026. Memasuki silabus Fase 2 yang berfokus pada "Backend AI Engine & UI/UX Dashboard Design", tujuan utama pembelajaran kali ini mencakup pelatihan model forecasting, evaluasi akurasi model, dan perancangan antarmuka dashboard. Kegiatan minggu ini diawali dengan pertemuan kelompok melalui Google Meet untuk membahas hasil pengerjaan model dan membagi materi persiapan presentasi progres kepada mentor. Pada hari Selasa, 29 September 2026, kami mempresentasikan hasil pengembangan proyek forecasting tersebut. Setelah presentasi, mentor memberikan beberapa masukan evaluasi, di antaranya adalah arahan untuk menggunakan variasi tiga tenant dan merchant yang berbeda, memperluas waktu prediksi menjadi 24 jam, serta membuat tampilan sistem menjadi lebih interaktif.
+
+Menindaklanjuti masukan dari mentor tersebut, fokus kegiatan pada pertengahan minggu dialihkan pada proses revisi data dan modifikasi kode program. Pada tanggal 30 September dan 1 Oktober, saya dan tim secara bertahap mengimplementasikan revisi agar sistem menggunakan data dari tiga tenant dan tiga merchant yang berbeda. Proses penambahan variasi data ini kami kerjakan secara kolaboratif dengan memodifikasi skrip generator data (generate_data.py). Selanjutnya, pada tanggal 2 Oktober, kami merevisi model forecasting dengan memperluas rentang waktu prediksi dari yang sebelumnya hanya 12 jam menjadi 24 jam penuh. Langkah ini memerlukan adanya perubahan pada kode dan proses pengolahan data agar sistem mampu menghasilkan prediksi periode waktu yang lebih panjang secara akurat. 
+
+Pada akhir minggu, kegiatan berfokus pada perbaikan antarmuka pengguna (user interface) agar sistem prediksi menjadi lebih interaktif dan mudah digunakan. Kami menyempurnakan tampilan dashboard GETO Analytics, sehingga grafik proyeksi tren pesanan per jam (Hourly Order Volume Forecast) dapat menampilkan hasil secara visual dan memungkinkan penyesuaian parameter berdasarkan tenant serta merchant yang dipilih. Keseluruhan rangkaian perbaikan ini sejalan dengan target luaran (output) silabus minggu keenam, di mana mahasiswa diharapkan mampu melewati Checkpoint Review untuk mengevaluasi logika serta akurasi model, dan pada akhirnya menghasilkan model forecasting yang sudah terlatih, siap pakai, serta dapat diserialisasi ke dalam bentuk penyimpanan file (.pkl atau .joblib).

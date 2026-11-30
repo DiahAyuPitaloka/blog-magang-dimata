@@ -1,0 +1,13 @@
+---
+title: "Week 10 - Kunjungan Monitoring Pimpinan dan Revisi Antarmuka Project"
+week: "Week 10"
+date: "26 - 31 Oktober2026"
+tags: ["Magang", "UI/UX", "Frontend"]
+coverImage: "/images/week-10.png"
+---
+
+Laporan ini merangkum kegiatan magang di PT. Dimata Sora Jayate pada minggu kesepuluh, yang berlangsung dari tanggal 26 hingga 31 Oktober 2026. Kegiatan minggu ini diawali dengan persiapan presentasi pada 26 Oktober, di mana kami meninjau kembali hasil implementasi halaman login dan register serta membagi tugas penyampaian progres agar setiap anggota siap menjelaskan bagian pekerjaannya kepada mentor. Momen penting pada minggu ini terjadi pada hari Selasa, 27 Oktober, saat kami menerima kunjungan monitoring secara langsung (on site) dari pimpinan universitas untuk meninjau jalannya pelaksanaan kegiatan magang. Pada hari yang sama, kami juga berdiskusi dengan mentor dan mendapatkan beberapa masukan krusial, khususnya arahan untuk memperbaiki tampilan serta alur halaman register, dan menyempurnakan fitur lupa kata sandi pada halaman login.
+
+Menindaklanjuti masukan tersebut, pada tanggal 28 Oktober kami melakukan diskusi kelompok untuk memahami detail revisi yang diminta sebelum mulai melakukan pengerjaan. Di hari tersebut, kami juga mengikuti sesi bimbingan kedua secara daring bersama dosen pembimbing guna melaporkan perkembangan proyek dan berbagai pekerjaan yang telah diselesaikan selama magang. Keesokan harinya, fokus pengerjaan beralih pada perbaikan rancangan wireframe dan desain UI/UX halaman login dan register menggunakan Figma. Kami melakukan penyesuaian tata letak, komponen antarmuka, dan alur penggunaan agar desain yang baru lebih sesuai dengan kebutuhan dan arahan mentor.
+
+Menjelang akhir minggu, tepatnya pada 30 Oktober, kami langsung mengimplementasikan hasil revisi desain UI/UX terbaru dari Figma tersebut ke dalam baris kode frontend. Proses ini mencakup penyesuaian tampilan komponen dan perbaikan tata letak agar hasil kodingan selaras dengan desain visualnya. Sebagai penutup rangkaian kegiatan minggu kesepuluh, pada hari Sabtu kami melakukan pengecekan ulang dan evaluasi terhadap hasil revisi frontend tersebut. Pemeriksaan ini sangat penting untuk memastikan kesesuaian antara hasil implementasi dengan rancangan Figma, memastikan komponen antarmuka tersusun dengan baik, serta mengidentifikasi bagian-bagian yang sekiranya masih memerlukan perbaikan sebelum melangkah ke tahap pengembangan proyek berikutnya.

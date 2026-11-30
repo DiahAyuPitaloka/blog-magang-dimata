@@ -1,0 +1,13 @@
+---
+title: "Week 11 - Penyederhanaan Fitur Autentikasi dan Perancangan Ulang Halaman Login"
+week: "Week 11"
+date: "2 - 7 November 2026"
+tags: ["Magang", "UI/UX", "Frontend"]
+coverImage: "/images/week-11.png"
+---
+
+Laporan ini merangkum kegiatan magang di PT. Dimata Sora Jayate pada minggu kesebelas, yang berlangsung dari tanggal 2 hingga 7 November 2026. Kegiatan minggu ini diawali dengan persiapan presentasi pada 2 November, di mana kami membahas perkembangan proyek, meninjau kembali hasil revisi yang telah dilakukan sebagai bahan evaluasi, serta membagi tugas penyampaian progres sesuai bagian pekerjaan masing-masing. Momen evaluasi penting pada minggu ini terjadi pada hari Selasa, 3 November, saat kami mengikuti pertemuan bersama mentor melalui Google Meet untuk mempresentasikan perkembangan proyek sekaligus membahas kebutuhan pengembangan selanjutnya. Pada pertemuan tersebut, kami mendapatkan arahan krusial untuk menyederhanakan fitur autentikasi dengan menghilangkan bagian pendaftaran (register) agar sistem hanya berfokus pada fitur login, di samping arahan untuk melakukan penggantian database yang digunakan dalam proyek.
+
+Menindaklanjuti masukan tersebut, pada tanggal 4 November kami melakukan penyesuaian pada struktur proyek frontend dengan menghapus komponen antarmuka dan kode program yang berkaitan dengan fitur register, lupa kata sandi, serta elemen pendukung lainnya yang tidak lagi digunakan. Langkah ini dilakukan untuk menyederhanakan struktur proyek dan memusatkan pengembangan pada alur autentikasi login. Keesokan harinya, fokus pengerjaan beralih pada perancangan ulang alur penggunaan, wireframe, dan desain UI halaman login menggunakan Figma. Kami menyusun kembali komponen visual dan mengatur tata letak agar tampilan antarmuka yang baru lebih sederhana serta sesuai dengan kebutuhan proyek terbaru.
+
+Menjelang akhir minggu, tepatnya pada 6 November, kami langsung mengimplementasikan desain halaman login terbaru dari Figma tersebut ke dalam baris kode frontend. Proses ini berfokus pada penerapan perubahan tata letak, komponen antarmuka, dan elemen visual agar hasil implementasi selaras dengan rancangan desain yang telah diperbarui. Sebagai penutup rangkaian kegiatan minggu kesebelas, pada hari Sabtu, 7 November, kami melakukan pengecekan ulang dan evaluasi terhadap hasil pengembangan halaman login tersebut. Pemeriksaan ini dilakukan untuk memastikan kesesuaian tampilan dengan desain Figma, mengecek susunan komponen antarmuka, serta mengidentifikasi kemungkinan kesalahan yang masih perlu diperbaiki agar halaman login dapat berjalan sesuai kebutuhan proyek.
