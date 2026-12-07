@@ -1,5 +1,5 @@
 ---
-title: "Week 08 - Presentasi Progres dan Pengembangan Frontend Dashboard"
+title: "Presentasi Progres dan Pengembangan Frontend Dashboard"
 week: "Week 08"
 date: "12 - 17 Oktober 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

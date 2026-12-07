@@ -1,5 +1,5 @@
 ---
-title: "Week 13 - Evaluasi Frontend dan Pengunggahan Kode Proyek ke GitHub"
+title: "Evaluasi Frontend dan Pengunggahan Kode Proyek ke GitHub"
 week: "Week 13"
 date: "16 - 21 November 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

@@ -1,5 +1,5 @@
 ---
-title: "Week 03 - Eksplorasi Model Forecasting"
+title: "Eksplorasi Model Forecasting"
 week: "Week 03"
 date: "7 - 12 September 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

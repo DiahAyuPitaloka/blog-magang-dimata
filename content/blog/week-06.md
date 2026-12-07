@@ -1,5 +1,5 @@
 ---
-title: "Week 06 - Evaluasi Model Forecasting, Revisi Data, dan Pengembangan Dashboard Interaktif"
+title: "Evaluasi Model Forecasting, Revisi Data, dan Pengembangan Dashboard Interaktif"
 week: "Week 06"
 date: "28 September - 3 Oktober 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

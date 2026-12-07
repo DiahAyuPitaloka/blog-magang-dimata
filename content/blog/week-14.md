@@ -1,5 +1,5 @@
 ---
-title: "Week 14 - Pendalaman Pengelolaan GitHub dan Penyusunan Laporan Akhir"
+title: "Pendalaman Pengelolaan GitHub dan Penyusunan Laporan Akhir"
 week: "Week 14"
 date: "23 - 28 November 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

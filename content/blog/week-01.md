@@ -1,5 +1,5 @@
 ---
-title: "Week 01 - Industrial Workflow & Git Setup di PT. Dimata Sora Jayate"
+title: "Industrial Workflow & Git Setup di PT. Dimata Sora Jayate"
 week: "Week 01"
 date: "26 - 29 Agustus 2026"
 tags: ["Onboarding", "UI/UX", "Wireframing"]

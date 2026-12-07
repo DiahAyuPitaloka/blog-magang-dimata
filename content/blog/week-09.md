@@ -1,5 +1,5 @@
 ---
-title: "Week 09 - Pengembangan Halaman Login"
+title: "Pengembangan Halaman Login"
 week: "Week 09"
 date: "19 - 24 Oktober 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

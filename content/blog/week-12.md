@@ -1,5 +1,5 @@
 ---
-title: "Week 12 - Kepanitiaan DIGIFEST Bali dan Pengelolaan Booth Pameran ASPILUKI"
+title: "Kepanitiaan DIGIFEST Bali dan Pengelolaan Booth Pameran ASPILUKI"
 week: "Week 12"
 date: "9 - 14 November 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

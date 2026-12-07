@@ -1,5 +1,5 @@
 ---
-title: "Week 02 - Pendalaman Git dan Analisis Dataset Transaksi dengan Pandas"
+title: "Pendalaman Git dan Analisis Dataset Transaksi dengan Pandas"
 week: "Week 02"
 date: "31 - 5 September 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

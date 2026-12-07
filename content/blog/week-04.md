@@ -1,5 +1,5 @@
 ---
-title: "Week 04 - Evaluasi Model Forecasting dan Pengembangan Basic REST API Menggunakan Flask"
+title: "Evaluasi Model Forecasting dan Pengembangan Basic REST API Menggunakan Flask"
 week: "Week 04"
 date: "14 - 19 September 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

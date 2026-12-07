@@ -1,5 +1,5 @@
 ---
-title: "Week 10 - Kunjungan Monitoring Pimpinan dan Revisi Antarmuka Project"
+title: "Kunjungan Monitoring Pimpinan dan Revisi Antarmuka Project"
 week: "Week 10"
 date: "26 - 31 Oktober2026"
 tags: ["Magang", "UI/UX", "Frontend"]

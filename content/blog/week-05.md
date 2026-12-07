@@ -1,5 +1,5 @@
 ---
-title: "Week 05 - Kunjungan Dosen, Administrasi, dan Pengenalan Machine Learning"
+title: "Kunjungan Dosen, Administrasi, dan Pengenalan Machine Learning"
 week: "Week 05"
 date: "21 - 26 September 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

@@ -1,5 +1,5 @@
 ---
-title: "Week 11 - Penyederhanaan Fitur Autentikasi dan Perancangan Ulang Halaman Login"
+title: "Penyederhanaan Fitur Autentikasi dan Perancangan Ulang Halaman Login"
 week: "Week 11"
 date: "2 - 7 November 2026"
 tags: ["Magang", "UI/UX", "Frontend"]

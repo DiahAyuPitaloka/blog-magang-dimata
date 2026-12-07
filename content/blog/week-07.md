@@ -1,5 +1,5 @@
 ---
-title: "Week 07 - Desain UI/UX Dashboard Interaktif Menggunakan Figma"
+title: "Desain UI/UX Dashboard Interaktif Menggunakan Figma"
 week: "Week 07"
 date: " 5 - 10 Oktober 2026"
 tags: ["Magang", "UI/UX", "Frontend"]
